@@ -51,8 +51,8 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-PACKAGE_URL = "https://williamliaw.com/assets/downloads/Scriptorium.zip?v=a186d564"
-PACKAGE_SHA256 = "a186d5640de797e7fe9b12ed30d587b5d86b725ffc541e827a572acd73075a6d"   # the same pin as the installers'
+PACKAGE_URL = "https://williamliaw.com/assets/downloads/Scriptorium.zip?v=03456877"
+PACKAGE_SHA256 = "0345687734e6a018fa09e1522978ce269afd39873cd53245811882b64c64b5c9"   # the same pin as the installers'
 
 OBS = ".obsidian"
 BACKUP_PREFIX = "scriptorium-backup-"
